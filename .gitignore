@@ -1,5 +1,10 @@
+# Environment variables
+.env
+.env.*
+!.env.example
 
-.env/
+# Virtual environment
 myenv/
- 
-__pycache__/ 
+
+# Python cache
+__pycache__/
